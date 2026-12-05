@@ -2,7 +2,7 @@
  * ==============================================================================
  * GOOGLE APPS SCRIPT: E-WEDDING CARD BACKEND (RSVP, GUESTBOOK & SLIP UPLOAD)
  * Wedding of Beau & Kim (#BeauKimEverAfter)
- * Target Account: akaporn1234@gmail.com
+ * Target Account: ak••••••••@gmail.com
  * ==============================================================================
  * โค้ดนี้ใช้ติดตั้งใน Google Sheets > Extensions > Apps Script
  * รองรับ:

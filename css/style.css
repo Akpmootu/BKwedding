@@ -2112,3 +2112,6 @@ textarea.form-control {
     bottom: 5.5rem;
   }
 }
+
+/* Sample-card notice under the RSVP form */
+.form-demo-note{margin:.75rem 0 0;font-size:.85rem;text-align:center}

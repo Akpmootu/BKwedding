@@ -83,9 +83,9 @@
       navGift: "ของขวัญ",
       toastCopied: "คัดลอกเรียบร้อยแล้ว",
       toastColorCopied: "คัดลอกรหัสสีแล้ว: ",
-      rsvpSuccess: "ขอบพระคุณเป็นอย่างยิ่ง ได้รับข้อมูลตอบรับของท่านเรียบร้อยแล้ว!",
+      rsvpSuccess: "ขอบพระคุณค่ะ (การ์ดตัวอย่าง: ข้อมูลไม่ถูกส่งหรือบันทึกไปที่ใด)",
       rsvpError: "เกิดข้อผิดพลาด กรุณาลองใหม่อีกครั้ง หรือติดต่อผู้ประสานงาน",
-      slipSuccess: "ได้รับข้อมูลสลิปและคำอวยพรเรียบร้อยแล้ว ขอบพระคุณเป็นอย่างยิ่งค่ะ/ครับ!",
+      slipSuccess: "ขอบพระคุณค่ะ (การ์ดตัวอย่าง: สลิปและคำอวยพรไม่ถูกส่งหรือบันทึกไปที่ใด)",
       slipError: "เกิดข้อผิดพลาดในการส่ง กรุณาลองใหม่อีกครั้ง"
     },
     en: {
@@ -146,9 +146,9 @@
       navGift: "Gift",
       toastCopied: "Copied to clipboard!",
       toastColorCopied: "Copied color: ",
-      rsvpSuccess: "Thank you so much! Your RSVP has been received.",
+      rsvpSuccess: "Thank you! (Sample card: nothing was sent or stored.)",
       rsvpError: "An error occurred. Please try again or contact us directly.",
-      slipSuccess: "Thank you so much! Your gift slip and wishes have been received.",
+      slipSuccess: "Thank you! (Sample card: your slip and wishes were not sent or stored.)",
       slipError: "Failed to upload slip. Please try again."
     }
   };
@@ -313,9 +313,11 @@
           </div>
           <div class="contact-person-name">${name}</div>
           <div class="contact-actions-row">
+            ${c.phoneRaw ? `
             <a href="tel:${c.phoneRaw}" class="contact-action-btn contact-tel-btn">
-              <i class="fa-solid fa-phone"></i> ${c.phone}
-            </a>
+                <i class="fa-solid fa-phone"></i> ${c.phone}
+              </a>
+            ` : ''}
             ${c.facebook ? `
               <a href="${c.facebook}" target="_blank" rel="noopener noreferrer" class="contact-action-btn contact-fb-btn">
                 <i class="fa-brands fa-facebook"></i> Facebook
@@ -1049,6 +1051,7 @@
     if (copyBtn) {
       copyBtn.addEventListener('click', () => {
         const rawNum = WEDDING_CONFIG.gift.promptPayRaw;
+        if (!rawNum) { showToast('การ์ดตัวอย่าง: ไม่มีเลขพร้อมเพย์จริง'); return; }
         copyToClipboard(rawNum, `${translations[state.currentLang].toastCopied}: ${rawNum}`);
       });
     }

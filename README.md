@@ -32,7 +32,7 @@
 8. **Special Gift (ซองดิจิทัล & อัปโหลดสลิป):**
    - QR Code พร้อมเพย์ + ธนาคารกรุงศรีอยุธยา + ปุ่มคัดลอกเลขพร้อมเพย์
    - ฟอร์ม **"แจ้งการโอนเงิน & ส่งของขวัญ"** สำหรับอัปโหลดภาพสลิป พร้อมระบุชื่อ ยอดเงิน และคำอวยพร
-   - สลิปจะถูกบันทึกเข้า **Google Drive** และข้อมูลจะถูกบันทึกลง **Google Sheets** ของคุณ `akaporn1234@gmail.com`
+   - สลิปจะถูกบันทึกเข้า **Google Drive** และข้อมูลจะถูกบันทึกลง **Google Sheets** ของคุณ `ak••••••••@gmail.com`
 9. **Contact Us:**
    - การ์ดติดต่อพร้อมภาพถ่าย Portrait ของเจ้าสาว (โบ) และเจ้าบ่าว (คิม)
 10. **เครดิตผู้จัดทำ:**
@@ -40,12 +40,12 @@
 
 ---
 
-## ☁️ ขั้นตอนการตั้งค่า Google Sheets & Google Drive (เมลล์ akaporn1234@gmail.com)
+## ☁️ ขั้นตอนการตั้งค่า Google Sheets & Google Drive (เมลล์ ak••••••••@gmail.com)
 
-เพื่อให้ระบบ RSVP, คำอวยพร Guestbook, คอมเมนต์รูปภาพ และการอัปโหลดภาพสลิป บันทึกลงในบัญชี Google ของคุณ `akaporn1234@gmail.com`:
+เพื่อให้ระบบ RSVP, คำอวยพร Guestbook, คอมเมนต์รูปภาพ และการอัปโหลดภาพสลิป บันทึกลงในบัญชี Google ของคุณ `ak••••••••@gmail.com`:
 
 ### ขั้นตอนที่ 1: สร้าง Google Sheets
-1. ล็อกอินเข้า Google ด้วยบัญชี **`akaporn1234@gmail.com`**
+1. ล็อกอินเข้า Google ด้วยบัญชี **`ak••••••••@gmail.com`**
 2. ไปที่ [Google Sheets](https://sheets.new) และสร้าง Spreadsheet ใหม่ (ตั้งชื่อ เช่น *"Beau & Kim Wedding RSVP"*)
 3. ที่เมนูด้านบน คลิก **ส่วนขยาย (Extensions)** > **Apps Script**
 
@@ -59,20 +59,20 @@
 2. คลิกไอคอนฟันเฟือง ⚙️ ด้านซ้าย เลือกประเภทเป็น **เว็บแอป (Web app)**
 3. ตั้งค่าดังนี้:
    - **คำอธิบาย (Description):** Wedding API v1
-   - **ดำเนินการในฐานะ (Execute as):** **ฉัน (Me - akaporn1234@gmail.com)**
+   - **ดำเนินการในฐานะ (Execute as):** **ฉัน (Me - ak••••••••@gmail.com)**
    - **ผู้ที่มีสิทธิ์เข้าถึง (Who has access):** **ทุกคน (Anyone)** *(สำคัญมาก ต้องเลือก Anyone เพื่อให้หน้าเว็บส่งข้อมูลเข้ามาได้)*
 4. คลิก **ทำให้ใช้งานได้ (Deploy)**
-5. กดยอมรับสิทธิ์การเข้าถึง (Authorize Access) และเลือกบัญชี `akaporn1234@gmail.com`
+5. กดยอมรับสิทธิ์การเข้าถึง (Authorize Access) และเลือกบัญชี `ak••••••••@gmail.com`
 6. คัดลอก **URL ของเว็บแอป (Web App URL)** ที่ลงท้ายด้วย `/exec`
 
 ### ขั้นตอนที่ 4: เชื่อมต่อกับเว็บ
 เปิดไฟล์ **`js/config.js`** แล้ววาง URL ที่คัดลอกมาลงในช่อง `appsScriptUrl`:
 ```javascript
-appsScriptUrl: "https://script.google.com/macros/s/AKfycb.../exec",
+appsScriptUrl: "https://script.google.com/macros/s/<DEPLOYMENT_ID>/exec",
 ```
 
 > **หมายเหตุการทำงานของ Google Drive:**  
-> เมื่อแขกอัปโหลดภาพสลิป ระบบจะสร้างโฟลเดอร์ชื่อ **`Wedding_BeauKim_Slips`** ใน Google Drive ของคุณ `akaporn1234@gmail.com` ให้อัตโนมัติ และบันทึกลิงก์ของไฟล์สลิปนั้นลงในชีต **`Gifts & Slips`** ทันทีครับ
+> เมื่อแขกอัปโหลดภาพสลิป ระบบจะสร้างโฟลเดอร์ชื่อ **`Wedding_BeauKim_Slips`** ใน Google Drive ของคุณ `ak••••••••@gmail.com` ให้อัตโนมัติ และบันทึกลิงก์ของไฟล์สลิปนั้นลงในชีต **`Gifts & Slips`** ทันทีครับ
 
 ---
 

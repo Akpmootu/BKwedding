@@ -16,8 +16,6 @@ const WEDDING_CONFIG = {
       nickNameTh: "โบ",
       nickNameEn: "Beau",
       photo: "assets/images/bride-contact.jpg",
-      phone: "091-105-1074",
-      phoneRaw: "0911051074"
     },
     groom: {
       fullNameTh: "นายวุฒศภัทร์ ปราศภัย",
@@ -25,8 +23,6 @@ const WEDDING_CONFIG = {
       nickNameTh: "คิม",
       nickNameEn: "Kim",
       photo: "assets/images/groom-contact.jpg",
-      phone: "083-351-3634",
-      phoneRaw: "0833513634"
     },
     monogram: "B & K",
     shortNamesTh: "โบ & คิม",
@@ -187,9 +183,9 @@ const WEDDING_CONFIG = {
     bankNameEn: "Bank of Ayudhya (Krungsri)",
     accountNameTh: "น.ส. ณัฐฐิญา มณีโชคชูโรจน์",
     accountNameEn: "Ms. Nattiya Maneechokchuroj",
-    promptPayNumber: "1-9098-00774-90-4",
-    promptPayRaw: "1909800774904",
-    qrImage: "assets/images/qr-promptpay.jpg"
+    promptPayNumber: "x-xxxx-xxxxx-xx-x",
+    promptPayRaw: "",
+    qrImage: "assets/images/qr-sample.svg"
   },
 
   // ----------------------------------------------------------------------------
@@ -200,16 +196,12 @@ const WEDDING_CONFIG = {
       nameTh: "คุณโบ (เจ้าสาว)",
       nameEn: "Beau (Bride)",
       photo: "assets/images/bride-contact.jpg",
-      phone: "091-105-1074",
-      phoneRaw: "0911051074",
       facebook: "https://www.facebook.com/Beau.Nattiya"
     },
     {
       nameTh: "คุณคิม (เจ้าบ่าว)",
       nameEn: "Kim (Groom)",
       photo: "assets/images/groom-contact.jpg",
-      phone: "083-351-3634",
-      phoneRaw: "0833513634",
       facebook: "https://www.facebook.com/wutsapat.pradpai"
     }
   ],
@@ -264,8 +256,8 @@ const WEDDING_CONFIG = {
   // ----------------------------------------------------------------------------
   // 11. GOOGLE APPS SCRIPT WEB APP
   // ----------------------------------------------------------------------------
-  // บัญชี akaporn1234@gmail.com สำหรับบันทึก RSVP, Wishes, Photo Comments และอัปโหลดสลิปเข้า Google Drive
-  appsScriptUrl: "https://script.google.com/macros/s/AKfycbxs49enWNRD0kRefZCOa5ucVn6RrmEsXmFhe4nBRp0z-PCacWangyfPijhz6XfOpMmnbg/exec",
+  // การ์ดตัวอย่าง: ปิดการส่งข้อมูล (RSVP, คำอวยพร, คอมเมนต์รูป, สลิป) ทั้งหมด ข้อมูลอยู่ในเครื่องผู้ใช้เท่านั้น
+  appsScriptUrl: "",
   rsvpDeadline: "2026-11-15T23:59:59+07:00",
 
   // ----------------------------------------------------------------------------
